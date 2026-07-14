@@ -43,3 +43,13 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Local APK/AAB artifacts
+*.apk
+*.aab
+UTS-Cargo-*.apk
+UTS-Cargo-*.aab
+
+# iOS generated backup (Codemagic uchun kerak emas)
+ios_backup_generated/
+**/ios_backup_generated/

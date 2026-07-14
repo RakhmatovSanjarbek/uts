@@ -7,7 +7,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>Uts Cargo</string>
+	<string>UTS</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -15,7 +15,7 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>uts_cargo</string>
+	<string>UTS</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
@@ -24,19 +24,26 @@
 	<string>????</string>
 	<key>CFBundleVersion</key>
 	<string>$(FLUTTER_BUILD_NUMBER)</string>
-    <key>NSCameraUsageDescription</key>
-    <string>Pasport va yuk rasmlarini olish uchun kameraga ruxsat kerak</string>
-    <key>NSPhotoLibraryUsageDescription</key>
-    <string>Pasport va yuk rasmlarini yuklash uchun galereyaga ruxsat kerak</string>
-    <key>NSPhotoLibraryAddUsageDescription</key>
-    <string>Rasmlarni saqlash uchun galereyaga ruxsat kerak</string>
-    <key>NSMicrophoneUsageDescription</key>
-    <string>Video yozish uchun mikrofonga ruxsat kerak</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>NSCameraUsageDescription</key>
+	<string>Pasport va yuk rasmlarini olish uchun kameraga ruxsat kerak</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Yandex yetkazib berish uchun joylashuvingizni xaritada ko'rsatish kerak</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Pasport va yuk rasmlarini yuklash uchun galereyaga ruxsat kerak</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Rasmlarni saqlash uchun galereyaga ruxsat kerak</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Video yozish uchun mikrofonga ruxsat kerak</string>
 	<key>LSApplicationQueriesSchemes</key>
 	<array>
+		<string>https</string>
+		<string>http</string>
 		<string>tg</string>
 		<string>instagram</string>
 		<string>tel</string>
+		<string>mailto</string>
 	</array>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
@@ -68,6 +75,11 @@
 	</dict>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+		<string>fetch</string>
+	</array>
 	<key>UILaunchStoryboardName</key>
 	<string>LaunchScreen</string>
 	<key>UIMainStoryboardFile</key>
@@ -75,8 +87,6 @@
 	<key>UISupportedInterfaceOrientations</key>
 	<array>
 		<string>UIInterfaceOrientationPortrait</string>
-		<string>UIInterfaceOrientationLandscapeLeft</string>
-		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
 	<key>UISupportedInterfaceOrientations~ipad</key>
 	<array>
